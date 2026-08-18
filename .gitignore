@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Local datasets and experiments
+data/
+datasets/
+results/
+test_input/
+test_output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
